@@ -1,6 +1,6 @@
-<h1>Hi 👋, I'm Osvaldo</h1>
+
 <h4>🌎 Juazeiro do Norte, Ceará, Brasil. 🌎</h4>
-## Olá, meu nome é {seu nome}!
+## Olá, meu nome é <h1>Hi 👋, I'm Osvaldo</h1>!
 
 ### ⚙️ GitHub Analytics
 
