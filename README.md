@@ -15,7 +15,6 @@
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=header&text=Osvaldo%20Soares&fontSize=36&fontColor=fff&animation=twinkling&fontAlignY=40" />
 ---
 
 ### 🧑‍💻 Sobre mim
@@ -28,6 +27,11 @@
 ---
 
 ### 🛠️ Tecnologias & Ferramentas
+
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,ts,js,react,nextjs,tailwind,postgres,docker,kubernetes,aws,python,pytorch,tensorflow,git,vscode&perline=9" alt="Minhas Tecnologias" />
+</div> 
 
 <div align="left">
 
