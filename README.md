@@ -16,7 +16,9 @@
 </div>
 
 ---
-
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=osvaldosoares-hub&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de atividades" />
+</div>
 ### 🧑‍💻 Sobre mim
 
 - 💼 **Desenvolvedor Full Stack Pleno na Fermen.io**, atuando com arquiteturas distribuídas, microsserviços e plataformas educacionais com IA.
