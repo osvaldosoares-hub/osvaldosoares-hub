@@ -12,7 +12,11 @@
 </div>
 
 ---
-
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Ol%C3%A1%2C+eu+sou+o+Osvaldo+Soares!;Desenvolvedor+Full+Stack+Pleno;Pesquisador+em+IA+%26+Vis%C3%A3o+Computacional;Mestrando+em+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+(IFCE)" alt="Typing SVG" />
+  </a>
+</div>
 ### 🧑‍💻 Sobre mim
 
 - 💼 **Desenvolvedor Full Stack Pleno na Fermen.io**, atuando com arquiteturas distribuídas, microsserviços e plataformas educacionais com IA.
