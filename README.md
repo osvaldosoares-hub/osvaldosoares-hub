@@ -17,7 +17,9 @@
 
 ---
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=osvaldosoares-hub&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de atividades" />
+  <a href="https://github.com/osvaldosoares-hub/NOME_DO_REPO">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=osvaldosoares-hub&repo=NOME_DO_REPO&theme=tokyonight&hide_border=true" />
+  </a>
 </div>
 ### 🧑‍💻 Sobre mim
 
