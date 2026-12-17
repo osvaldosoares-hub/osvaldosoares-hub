@@ -15,12 +15,9 @@
 
 </div>
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=header&text=Osvaldo%20Soares&fontSize=36&fontColor=fff&animation=twinkling&fontAlignY=40" />
 ---
-<div align="center">
-  <a href="https://github.com/osvaldosoares-hub/NOME_DO_REPO">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=osvaldosoares-hub&repo=NOME_DO_REPO&theme=tokyonight&hide_border=true" />
-  </a>
-</div>
+
 ### 🧑‍💻 Sobre mim
 
 - 💼 **Desenvolvedor Full Stack Pleno na Fermen.io**, atuando com arquiteturas distribuídas, microsserviços e plataformas educacionais com IA.
