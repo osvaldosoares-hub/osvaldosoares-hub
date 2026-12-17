@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Osvaldo Soares" />
+<img src="./svg/hero.svg" width="100%" alt="Osvaldo Soares" />
 
 <br />
 
-<img src="./assets/highlights.svg" width="100%" alt="Destaques" />
+<img src="./svg/highlights.svg" width="100%" alt="Destaques" />
 
 <br />
 
-<img src="./assets/tech-stack.svg" width="100%" alt="Tech Stack" />
+<img src="./svg/tech-stack.svg" width="100%" alt="Tech Stack" />
 
 <br />
 
