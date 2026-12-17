@@ -1,1 +1,52 @@
 
+<svg width="850" height="185" viewBox="0 0 850 185" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="tg" cx="75%" cy="85%" r="55%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0B0F17" stop-opacity="0" />
+    </radialGradient>
+    <style>
+      .title { font: 700 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #64748B; letter-spacing: 1.8px; }
+      .cat { font: 700 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #818CF8; letter-spacing: 1px; }
+      .pill { font: 600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #CBD5E1; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="848" height="183" rx="16" fill="#0B0F17" stroke="#21262D" stroke-width="1.5" />
+  <rect x="1" y="1" width="848" height="183" rx="16" fill="url(#tg)" />
+
+  <text x="32" y="34" class="title">TECH STACK</text>
+
+  
+  <text x="32" y="68" class="cat">LANGUAGES</text>
+  <g transform="translate(155, 50)">
+    <rect width="92" height="26" rx="8" fill="#161B22" stroke="#30363D" /><text x="46" y="17" text-anchor="middle" class="pill">TypeScript</text>
+    <rect x="102" width="90" height="26" rx="8" fill="#161B22" stroke="#30363D" /><text x="147" y="17" text-anchor="middle" class="pill">JavaScript</text>
+    <rect x="202" width="66" height="26" rx="8" fill="#161B22" stroke="#30363D" /><text x="235" y="17" text-anchor="middle" class="pill">Java</text>
+    <rect x="278" width="76" height="26" rx="8" fill="#161B22" stroke="#30363D" /><text x="316" y="17" text-anchor="middle" class="pill">Python</text>
+    <rect x="364" width="60" height="26" rx="8" fill="#161B22" stroke="#30363D" /><text x="394" y="17" text-anchor="middle" class="pill">SQL</text>
+  </g>
+
+  
+  <text x="32" y="110" class="cat">WEB &amp; CLOUD</text>
+  <g transform="translate(155, 92)">
+    <rect width="70" height="26" rx="8" fill="#161B22" stroke="#30363D" /><text x="35" y="17" text-anchor="middle" class="pill">React</text>
+    <rect x="80" width="76" height="26" rx="8" fill="#161B22" stroke="#30363D" /><text x="118" y="17" text-anchor="middle" class="pill">Next.js</text>
+    <rect x="166" width="80" height="26" rx="8" fill="#161B22" stroke="#30363D" /><text x="206" y="17" text-anchor="middle" class="pill">Node.js</text>
+    <rect x="256" width="102" height="26" rx="8" fill="#161B22" stroke="#30363D" /><text x="307" y="17" text-anchor="middle" class="pill">Spring Boot</text>
+    <rect x="368" width="94" height="26" rx="8" fill="#161B22" stroke="#30363D" /><text x="415" y="17" text-anchor="middle" class="pill">PostgreSQL</text>
+    <rect x="472" width="72" height="26" rx="8" fill="#161B22" stroke="#30363D" /><text x="508" y="17" text-anchor="middle" class="pill">Docker</text>
+    <rect x="554" width="60" height="26" rx="8" fill="#161B22" stroke="#30363D" /><text x="584" y="17" text-anchor="middle" class="pill">AWS</text>
+  </g>
+
+  
+  <text x="32" y="152" class="cat">AI &amp; ML</text>
+  <g transform="translate(155, 134)">
+    <rect width="80" height="26" rx="8" fill="#161B22" stroke="#30363D" /><text x="40" y="17" text-anchor="middle" class="pill">PyTorch</text>
+    <rect x="90" width="98" height="26" rx="8" fill="#161B22" stroke="#30363D" /><text x="139" y="17" text-anchor="middle" class="pill">TensorFlow</text>
+    <rect x="198" width="108" height="26" rx="8" fill="#161B22" stroke="#30363D" /><text x="252" y="17" text-anchor="middle" class="pill">scikit-learn</text>
+    <rect x="316" width="110" height="26" rx="8" fill="#161B22" stroke="#30363D" /><text x="371" y="17" text-anchor="middle" class="pill">Hugging Face</text>
+    <rect x="436" width="96" height="26" rx="8" fill="#161B22" stroke="#30363D" /><text x="484" y="17" text-anchor="middle" class="pill">LangChain</text>
+    <rect x="542" width="110" height="26" rx="8" fill="#161B22" stroke="#30363D" /><text x="597" y="17" text-anchor="middle" class="pill">LLMs / RAG</text>
+  </g>
+</svg>
